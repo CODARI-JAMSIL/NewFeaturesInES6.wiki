@@ -1,4 +1,3 @@
-# Arrow Functions
 Arrow Function은 간단히 말해 function이라는 단어와 중괄호 숫자를 줄이려고 고안된 단축 문법입니다.
 
 ## (1) 문법
