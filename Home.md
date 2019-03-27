@@ -4,7 +4,7 @@
 
 * [[arrow functions|Arrow Functions]]   
 * [[let, const|let, const]]   
-* [[module(모듈)|Module(모듈)]]   
+* [[module|Module(모듈)]]   
 * [[async function|Async Function]]   
 * [[class|Class]]   
 * [[spread operator|Spread operator]]   
