@@ -2,7 +2,7 @@
 
 ### New Features in ECMAScript2015+
 
-* [[Arrow Functions|Arrow Functions]]   
+* [[arrow functions|Arrow Functions]]   
 * [[let, const|let, const]]   
 * [[Module(모듈)|Module(모듈)]]   
 * [[Async Function|Async Function]]   
