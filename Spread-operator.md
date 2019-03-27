@@ -1,4 +1,4 @@
-spread operator는 자바스크립트의 iterable 객체를 개별값으로 나누어 주며, "..."으로 표기합니다.   
+spread operator는 자바스크립트의 **iterable 객체를 개별값으로 나누어 주며, "..."으로 표기합니다.   **
 
 ## (1) Array Spreading
 기존의 배열이 있고, 이 기존의 배열이 새로운 배열의 일부가 되는 배열을 만들고 싶은 경우,   
