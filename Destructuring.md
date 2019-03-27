@@ -1,5 +1,5 @@
-destructuring은 객체나 배열을 변수로 '해체'하는 기능입니다.   
-destructuring는 배열과 객체에 패턴 매칭을 통한 데이터 바인딩을 제공합니다.   
+destructuring은 객체나 배열을 변수로 '**해체**'하는 기능입니다.   
+destructuring는 배열과 객체에 패턴 매칭을 통한 **데이터 바인딩**을 제공합니다.   
 destructuring는 할당 실패에 유연하며, 실패 시 undefined 값이 자동할당 됩니다.   
 
 ## (1) 객체 destructuring
