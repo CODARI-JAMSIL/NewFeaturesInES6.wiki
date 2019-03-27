@@ -4,13 +4,13 @@
 
 * [[arrow functions|Arrow Functions]]   
 * [[let, const|let, const]]   
-* [[Module(모듈)|Module(모듈)]]   
-* [[Async Function|Async Function]]   
-* [[Class|Class]]   
-* [[Spread operator|Spread operator]]   
-* [[Destructuring|Destructuring]]   
-* Template Literals   
-* Default Parameter   
+* [[module(모듈)|Module(모듈)]]   
+* [[async function|Async Function]]   
+* [[class|Class]]   
+* [[spread operator|Spread operator]]   
+* [[destructuring|Destructuring]]   
+* template literals   
+* default parameter   
 ....
 
    
