@@ -9,7 +9,8 @@
 * [[Destructuring|Destructuring]]   
 
    
-   
+### 실습 자료
+http://es6katas.org/  
 
 ### 참조   
 
